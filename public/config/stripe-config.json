@@ -1,0 +1,16 @@
+{
+  "products": {
+    "chatgpt-prompts-productivity": {
+      "priceId": "price_xxxxxxxxxxxxx",
+      "paymentLink": "https://buy.stripe.com/xxxxxx"
+    },
+    "side-hustle-starter": {
+      "priceId": "price_xxxxxxxxxxxxx",
+      "paymentLink": "https://buy.stripe.com/xxxxxx"
+    },
+    "ai-tools-creators": {
+      "priceId": "price_xxxxxxxxxxxxx",
+      "paymentLink": "https://buy.stripe.com/xxxxxx"
+    }
+  }
+}

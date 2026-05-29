@@ -1,0 +1,92 @@
+[
+  {
+    "id": "ai-personal-assistants",
+    "title": "AI Personal Assistants: The Automation Revolution",
+    "subtitle": "Stop Doing Busy Work. Hire Your First AI Employee Today.",
+    "description": "Master the tools and workflows that are saving top performers 10+ hours every week. Your definitive guide to building a Digital Brain that handles the mundane.",
+    "longDescription": "<p>Are you drowning in 'Life Admin'? Between endless emails, scheduling conflicts, grocery lists, and travel planning, your time is being drained by tasks that don't actually matter.</p><p><strong>AI Personal Assistants: The Automation Revolution</strong> is your guide to building a 'Digital Brain' that handles the mundane so you can focus on the meaningful.</p><ul><li>The 2026 Assistant Stack — why you need more than just ChatGPT</li><li>The 'Life Admin' Protocol — automate groceries, travel, and billing</li><li>Advanced Prompting — give your AI a persona and SOPs</li><li>Connectivity Blueprint — link AI to your calendar, email, and tasks</li><li>10 ready-to-use prompt templates</li></ul>",
+    "price": 12.99,
+    "coverImage": "images/ai-personal-assistant-cover.png",
+    "highlights": ["10+ Hours Saved/Week", "Life Admin Protocol", "Advanced Prompting", "10 Prompt Templates"],
+    "stripePriceId": "",
+    "stripePaymentLink": "",
+    "features": [
+      "PDF format — 40+ pages of actionable content",
+      "Lifetime access with free updates",
+      "10 ready-to-use prompt templates",
+      "Immediate download after purchase"
+    ]
+  },
+  {
+    "id": "human-first-protocol",
+    "title": "The Human-First Protocol: Beat AI Detectors & GPTisms",
+    "subtitle": "They Can Detect the AI. They Can't Detect the Human.",
+    "description": "Learn the exact techniques to make AI-assisted writing sound 100% human. Beat detectors, remove the 'GPT smell', and build an authentic brand voice.",
+    "longDescription": "<p>Readers can smell AI-written content. And they hate it. Post-2024 content fatigue is real — people crave authentic, human writing.</p><p><strong>The Human-First Protocol</strong> is your guide to working WITH AI while keeping your unique voice. Not just to pass detectors — but to write content people actually love reading.</p><ul><li>Identify the 'GPT Smell' — phrases that trigger detectors</li><li>Master Semantic Ablation — intentionally 'imperfect' your AI drafts</li><li>Detector-Proof Your Brand — build a Human-Verified identity</li><li>The Personal Anecdote Strategy — AI as researcher, you as storyteller</li><li>Before & After rewrites — real examples</li></ul>",
+    "price": 8.99,
+    "coverImage": "images/human-first-cover.png",
+    "highlights": ["Beat AI Detectors", "Remove GPTisms", "Authentic Voice", "Before & After Examples"],
+    "stripePriceId": "",
+    "stripePaymentLink": "",
+    "features": [
+      "PDF format — actionable techniques",
+      "Lifetime access with free updates",
+      "Before & After rewrite examples",
+      "Immediate download after purchase"
+    ]
+  },
+  {
+    "id": "chatgpt-prompts-productivity",
+    "title": "ChatGPT Prompts for Productivity",
+    "subtitle": "200+ Power Prompts to Supercharge Your Workflow",
+    "description": "Unlock the full potential of AI with this curated collection of 200+ prompts designed to boost your productivity.",
+    "longDescription": "<p>Tired of staring at a blank ChatGPT window? This guide gives you 200+ battle-tested prompts organized by category.</p><ul><li>200+ ready-to-use prompts</li><li>Organized into 10 productivity categories</li><li>Real-world examples for every prompt</li><li>Pro tips for customizing prompts</li></ul>",
+    "price": 9.99,
+    "coverImage": "images/placeholder-cover.jpg",
+    "highlights": ["200+ Ready Prompts", "10 Categories", "Real Examples", "Instant Results"],
+    "stripePriceId": "",
+    "stripePaymentLink": "",
+    "features": [
+      "PDF format — works on any device",
+      "Lifetime access with free updates",
+      "Printable worksheets included",
+      "Immediate download after purchase"
+    ]
+  },
+  {
+    "id": "side-hustle-starter",
+    "title": "Side Hustle Starter Kit",
+    "subtitle": "Turn Your Skills Into Income — Fast",
+    "description": "A no-fluff guide to launching a profitable side hustle using free tools.",
+    "longDescription": "<p>Ready to make extra income? This step-by-step guide walks you through finding your niche, setting up shop with free tools, and landing your first clients.</p><ul><li>7 proven side hustle models</li><li>Step-by-step launch checklists</li><li>Free tools directory</li><li>Pricing templates & scripts</li></ul>",
+    "price": 12.99,
+    "coverImage": "images/placeholder-cover.jpg",
+    "highlights": ["7 Business Models", "Launch Checklist", "Free Tools", "Proven Strategies"],
+    "stripePriceId": "",
+    "stripePaymentLink": "",
+    "features": [
+      "PDF format — 85+ pages",
+      "Printable worksheets & templates",
+      "Free tools directory with links",
+      "Lifetime access with updates"
+    ]
+  },
+  {
+    "id": "ai-tools-creators",
+    "title": "AI Tools for Creators",
+    "subtitle": "50+ AI Tools to 10x Your Content Creation",
+    "description": "Discover the best free and affordable AI tools for writing, design, video, music, and marketing.",
+    "longDescription": "<p>Create faster with 50+ AI tools reviewed and ranked — including free and affordable options for every stage of content creation.</p><ul><li>50+ AI tools reviewed & ranked</li><li>Free and affordable options</li><li>Workflow templates included</li><li>Tool comparison charts</li></ul>",
+    "price": 7.99,
+    "coverImage": "images/placeholder-cover.jpg",
+    "highlights": ["50+ Tools Reviewed", "Free Options", "Workflows", "Comparison Charts"],
+    "stripePriceId": "",
+    "stripePaymentLink": "",
+    "features": [
+      "PDF format — 60+ pages",
+      "Tool comparison charts",
+      "Direct links to every tool",
+      "Bonus: workflow templates"
+    ]
+  }
+]
